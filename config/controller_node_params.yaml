@@ -1,0 +1,15 @@
+goal_publisher:
+  ros__parameters:
+    wait_before_next: 2.5    # Tempo di attesa dopo il raggiungimento (secondi)
+    loop_rate: 1.0             # Frequenza del ciclo principale (Hz)
+    goals: [                 # Lista piatta di coordinate
+      16.0, 4.0, 1.0,
+       1.0, 1.0, 2.0,
+      16.0, 7.5, 1.8,
+       8.0, 8.0, 1.6,
+      16.2, 2.0, 2.0,
+      12.5, 1.0, 1.5,
+      17.8, 4.0, 2.5,
+       7.0, 4.0, 1.5,
+       1.5, 7.0, 2.0
+    ]
